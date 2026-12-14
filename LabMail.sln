@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{01C8F729-84A1-4C36-9C41-BDB332314D43}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabMail.Core", "src\LabMail.Core\LabMail.Core.csproj", "{E4838B71-7596-41EA-B799-D90D96185292}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabMail.Infrastructure", "src\LabMail.Infrastructure\LabMail.Infrastructure.csproj", "{F7B54198-593A-4C4C-A8EA-FE64B3CE6061}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{050C0195-C5B3-4778-9517-3A846B9A3120}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabMail.Core.Tests", "tests\LabMail.Core.Tests\LabMail.Core.Tests.csproj", "{7A738156-8BDC-4C28-AAF4-2B2905D1D47B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabMail.App", "src\LabMail.App\LabMail.App.csproj", "{A1B2C3D4-0005-4000-8000-000000000005}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1B2C3D4-0005-4000-8000-000000000005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-0005-4000-8000-000000000005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B2C3D4-0005-4000-8000-000000000005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-0005-4000-8000-000000000005}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4838B71-7596-41EA-B799-D90D96185292}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4838B71-7596-41EA-B799-D90D96185292}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4838B71-7596-41EA-B799-D90D96185292}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4838B71-7596-41EA-B799-D90D96185292}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7B54198-593A-4C4C-A8EA-FE64B3CE6061}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7B54198-593A-4C4C-A8EA-FE64B3CE6061}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7B54198-593A-4C4C-A8EA-FE64B3CE6061}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7B54198-593A-4C4C-A8EA-FE64B3CE6061}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A738156-8BDC-4C28-AAF4-2B2905D1D47B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A738156-8BDC-4C28-AAF4-2B2905D1D47B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A738156-8BDC-4C28-AAF4-2B2905D1D47B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A738156-8BDC-4C28-AAF4-2B2905D1D47B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E4838B71-7596-41EA-B799-D90D96185292} = {01C8F729-84A1-4C36-9C41-BDB332314D43}
+		{F7B54198-593A-4C4C-A8EA-FE64B3CE6061} = {01C8F729-84A1-4C36-9C41-BDB332314D43}
+		{7A738156-8BDC-4C28-AAF4-2B2905D1D47B} = {050C0195-C5B3-4778-9517-3A846B9A3120}
+	EndGlobalSection
+EndGlobal
